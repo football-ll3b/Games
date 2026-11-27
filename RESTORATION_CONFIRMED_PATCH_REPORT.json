@@ -1,0 +1,13 @@
+{
+  "source": "Jaras_47_16_Categories_Restoration_Review.zip",
+  "applied_confirmed_text_changes": 3,
+  "occurrences_before": [
+    1,
+    1,
+    1
+  ],
+  "unresolved_semantic_review_items": 55,
+  "points_changes_not_applied": 42,
+  "gameplay_unchanged": true,
+  "note": "Review build only; not final 16-category restoration."
+}

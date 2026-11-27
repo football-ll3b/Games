@@ -1,0 +1,35 @@
+[
+  {
+    "category": "🎉 عادات وتقاليد",
+    "previous_count": 30,
+    "new_count": 30,
+    "changed_positions": 0,
+    "source_point_counts": {
+      "200": 15,
+      "400": 12,
+      "600": 3
+    }
+  },
+  {
+    "category": "عالم الحيوانات",
+    "previous_count": 61,
+    "new_count": 30,
+    "changed_positions": 30,
+    "source_point_counts": {
+      "200": 11,
+      "400": 18,
+      "600": 1
+    }
+  },
+  {
+    "category": "معالم مشهورة",
+    "previous_count": 30,
+    "new_count": 30,
+    "changed_positions": 30,
+    "source_point_counts": {
+      "200": 18,
+      "400": 8,
+      "600": 4
+    }
+  }
+]
