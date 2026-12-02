@@ -1,8 +1,29 @@
-/* Only category illustrations, preserving the original selection and point controls. */
-#categoryChoices .category-emoji:has(img[data-jaras-cat]){width:72px;height:56px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 72px;overflow:hidden;border-radius:9px;background:#0b1b38}
-#categoryChoices .category-emoji img[data-jaras-cat]{display:block;width:100%;height:100%;object-fit:cover}
-#board .cat-icon:has(img[data-jaras-cat]){display:block;width:100%;height:auto;aspect-ratio:1.8;overflow:hidden;border-radius:10px;margin:0 auto 6px}
-#board .cat-icon img[data-jaras-cat]{display:block;width:100%;height:100%;object-fit:cover}
-@media(max-width:700px){#categoryChoices .category-emoji:has(img[data-jaras-cat]){width:54px;height:45px;flex-basis:54px}}
+/* 1.6.0: unified category art and reference split-board. */
+body.neon-trivia #categoryChoices{grid-template-columns:repeat(auto-fit,minmax(142px,1fr))!important;gap:10px!important;}
+body.neon-trivia #categoryChoices .choice{position:relative;display:flex!important;flex-direction:column!important;align-items:stretch!important;padding:0!important;gap:0!important;overflow:hidden;border-radius:12px!important;border:1px solid #64558b!important;background:#141527!important;min-height:0!important;box-shadow:0 3px 10px #0004!important;}
+body.neon-trivia #categoryChoices .choice.selected{outline:3px solid #f6c45a;outline-offset:-3px;border-color:#f6c45a!important;}
+body.neon-trivia #categoryChoices .choice input{position:absolute;top:8px;right:8px;z-index:3;width:22px;height:22px;accent-color:#f4bd55;}
+body.neon-trivia #categoryChoices .choice .category-emoji{display:flex!important;align-items:center;justify-content:center;width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:4/3!important;flex:0 0 auto!important;overflow:hidden;margin:0!important;border-radius:0!important;background:#211846;}
+body.neon-trivia #categoryChoices .choice .category-emoji img{width:100%!important;height:100%!important;object-fit:cover!important;display:block;}
+body.neon-trivia #categoryChoices .choice>span:not(.category-emoji){background:#fff4e8;color:#1c1831!important;display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:6px;font-weight:800;font-size:clamp(12px,1.5vw,16px);line-height:1.3;overflow-wrap:anywhere;}
+body.neon-trivia #categoryChoices .category-locked{cursor:default!important;opacity:.75;}
+body.neon-trivia #categoryChoices .category-locked small{position:absolute;top:8px;left:8px;background:#19152aeb;color:#fff;padding:4px 8px;border-radius:6px;z-index:4;}
+body.neon-trivia #boardPanel{background:#101113!important;border:1px solid #303134!important;padding:clamp(8px,1.5vw,18px)!important;}
+body.neon-trivia #boardPanel #board{grid-template-columns:repeat(var(--jaras-columns,2),minmax(0,1fr))!important;gap:clamp(10px,2vw,24px)!important;}
+body.neon-trivia #boardPanel #board .split-cat{direction:ltr;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));padding:0!important;gap:0!important;overflow:hidden;border:1px solid #737477!important;border-radius:10px!important;background:#18191d!important;min-height:150px!important;aspect-ratio:2.24;box-shadow:none!important;text-align:center;}
+body.neon-trivia #boardPanel #board .split-cat .point-stack{display:grid;grid-template-rows:repeat(3,minmax(0,1fr));min-width:0;min-height:0;}
+body.neon-trivia #boardPanel #board .split-cat .point-tile{margin:0!important;width:100%!important;height:100%!important;min-height:0!important;min-width:0!important;padding:4px 1px!important;border:0!important;border-radius:0!important;background:#18191d!important;color:#fff!important;font-size:clamp(17px,2.25vw,32px)!important;font-weight:800;line-height:1.1!important;box-shadow:none!important;text-shadow:none!important;transform:none!important;}
+body.neon-trivia #boardPanel #board .split-cat .point-tile+.point-tile{border-top:1px solid #65666a!important;}
+body.neon-trivia #boardPanel #board .split-cat .point-tile:hover:not(:disabled){background:#33353c!important;filter:none!important;}
+body.neon-trivia #boardPanel #board .split-cat .point-tile:focus-visible{outline:3px solid #ffd36e;outline-offset:-4px;z-index:2;}
+body.neon-trivia #boardPanel #board .split-cat .point-tile.claimed{background:var(--claimed-bg,#233456)!important;opacity:.83!important;color:white!important;filter:none!important;cursor:default;}
+body.neon-trivia #boardPanel #board .split-cat .cat-center{direction:rtl;display:grid;grid-template-rows:minmax(0,1fr) auto;min-width:0;min-height:0;background:#221841;overflow:hidden;border-inline:1px solid #65666a;}
+body.neon-trivia #boardPanel #board .split-cat .cat-icon{display:flex!important;align-items:center;justify-content:center;min-height:0!important;min-width:0;overflow:hidden;width:100%!important;height:100%!important;aspect-ratio:auto!important;border-radius:0!important;margin:0!important;filter:none!important;}
+body.neon-trivia #boardPanel #board .split-cat .cat-icon img{display:block;width:100%!important;height:100%!important;max-height:none!important;max-width:none!important;object-fit:cover!important;border-radius:0!important;padding:0!important;}
+body.neon-trivia #boardPanel #board .split-cat .cat-icon img.jaras-real-logo,body.neon-trivia #categoryChoices .choice img.jaras-real-logo{object-fit:contain!important;background:#fff!important;padding:5px!important;box-sizing:border-box;}
+body.neon-trivia #boardPanel #board .split-cat h3{display:flex!important;justify-content:center;align-items:center;min-height:clamp(35px,4.5vw,52px)!important;margin:0!important;padding:5px 3px!important;background:#fff4e8!important;color:#171717!important;line-height:1.25!important;font-weight:800!important;font-size:clamp(11px,1.45vw,18px)!important;overflow-wrap:anywhere;border-radius:0!important;text-shadow:none!important;}
+@media(max-width:600px){body.neon-trivia #boardPanel #board{grid-template-columns:1fr!important;gap:12px!important}body.neon-trivia #boardPanel #board .split-cat{min-height:146px!important}body.neon-trivia #categoryChoices{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 
-#categoryChoices .choice img.jaras-real-logo,#board .cat img.jaras-real-logo{object-fit:contain!important;background:#f4f4f9;border-radius:10px;padding:4px;box-sizing:border-box}
+/* Approved 67-cover artwork: keep the complete cropped art visible; labels remain actual game text. */
+body.neon-trivia #categoryChoices .choice .category-emoji img,body.neon-trivia #boardPanel #board .split-cat .cat-icon img{object-fit:contain!important;background:#100d24!important;}
+body.neon-trivia #categoryChoices .choice>span:not(.category-emoji),body.neon-trivia #boardPanel #board .split-cat h3{background:linear-gradient(180deg,#291b47,#141126)!important;color:#fff!important;border-top:1px solid #a46ce7!important;}

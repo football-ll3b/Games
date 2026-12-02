@@ -1,0 +1,27 @@
+{
+  "version": "1.6.0",
+  "status": "visual update / test build",
+  "old_questions_preserved": 2428,
+  "active_questions": 3418,
+  "active_categories": 64,
+  "locked_categories": 3,
+  "new_category_covers": 17,
+  "old_covers_enhanced": 50,
+  "total_covers": 67,
+  "old_other_game_files_unchanged": [
+    "index.html",
+    "feud.html",
+    "vault.html",
+    "mystery.html",
+    "jaras-motion.js",
+    "jaras-audio.js",
+    "jaras-announcer.js",
+    "jaras-v53.js",
+    "neon-view.js",
+    "neon-stage.css"
+  ],
+  "asset_check": "passed",
+  "javascript_syntax_check": "passed",
+  "browser_ui_test": "blocked by administrator policy; not visually verified",
+  "pending": "210 image-only questions are not activated, other question art and comprehensive factual review remain pending"
+}

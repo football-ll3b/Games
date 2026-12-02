@@ -1,0 +1,16 @@
+{
+  "javascript_syntax_checks": {
+    "index.html": 3,
+    "trivia.html": 7,
+    "feud.html": 6,
+    "vault.html": 4,
+    "mystery.html": 2
+  },
+  "draw_test_samples": 1200,
+  "old_questions_preserved": 3418,
+  "new_questions": 690,
+  "total_playable": 4108,
+  "covers_decoded": 77,
+  "other_games_byte_identical": true,
+  "browser_test": "Blocked by environment (ERR_BLOCKED_BY_ADMINISTRATOR); no end-to-end test performed."
+}

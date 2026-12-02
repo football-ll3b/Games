@@ -1,0 +1,63 @@
+{
+  "base": "Jaras_V160_Approved_67.zip",
+  "version": "1.6.1",
+  "playable_categories": 74,
+  "playable_questions": 4108,
+  "deferred_categories": 3,
+  "deferred_questions": 210,
+  "embedded_covers": 77,
+  "new_questions": 690,
+  "new_level_counts": {
+    "200": 230,
+    "400": 230,
+    "600": 230
+  },
+  "new_covers": {
+    "جسم الإنسان": {
+      "source": "neon_anatomy_hero_in_the_stars.png",
+      "sha256": "315edfda6dba1e3241099712cd75970e4d261e796086da3210e51acaf51c7e91"
+    },
+    "الأرقام القياسية": {
+      "source": "neon_world_record_trophy_showcase.png",
+      "sha256": "37f41f4ee36f970247543de4fcc545e24b25861f29c145659e622633af5a2c7c"
+    },
+    "خمن السنة": {
+      "source": "neon_timeline_mystery_game_cover.png",
+      "sha256": "7388d680da27d71e53d8baa34349d7015bb83c74ed9accf5eb1bd897d46657cc"
+    },
+    "المهن والوظائف": {
+      "source": "neon_career_heroes_professions_united.png",
+      "sha256": "ee0198daa26ed5b4c0e3661fcc479c9a5cb7778a8b784d8a162edd237f44046c"
+    },
+    "عالم البحار": {
+      "source": "neon_reef_turtle_and_dolphin.png",
+      "sha256": "0d6697f9036b574595d46afa49e9aa074d769db38ccea2a30952f3284b698a24"
+    },
+    "خمن المشهور من التلميحات": {
+      "source": "neon_celebrity_clue_challenge.png",
+      "sha256": "761d4dc545b427cb4ba5c9099aaa35f28ed75d0989747ec3b54ca8d764c26804"
+    },
+    "الكيمياء والفيزياء": {
+      "source": "neon_chemistry_and_physics_lab.png",
+      "sha256": "26b560ae044dbcb2609ea3a943673c4d0a5671812a4eab969410689fc38186d2"
+    },
+    "خمن المسلسل من القصة": {
+      "source": "neon_storybook_television_cosmos.png",
+      "sha256": "333c0d9e0afc80725482403aba485b3eccc8f98ee3bf7c2c0318bf869d88c185"
+    },
+    "الأول في التاريخ": {
+      "source": "pioneer_of_impossible_milestones.png",
+      "sha256": "9281df184eeda3b2c8245b048b52c04ee09d60c3409872c519e05f79eb5851fc"
+    },
+    "الكلمة الدخيلة": {
+      "source": "neon_arabic_letter_intruder.png",
+      "sha256": "4ea7964f6ae20ef6d574b72ab97a1bf372c95b2893fa513a3dbae835edfe5196"
+    }
+  },
+  "other_games_unchanged": [
+    "index.html",
+    "feud.html",
+    "vault.html",
+    "mystery.html"
+  ]
+}

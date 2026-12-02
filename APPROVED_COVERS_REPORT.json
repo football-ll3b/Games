@@ -1,0 +1,679 @@
+{
+  "base": "Jaras_V160_Embedded_Covers_GitHub.zip",
+  "source": "a_crisp_highly_detailed_neon_glow_icon_grid_im.png",
+  "covers": 67,
+  "unique_hashes": 67,
+  "tiles": [
+    {
+      "category": "أنميات",
+      "approved_tile": 1,
+      "original_index": 1,
+      "crop_px": [
+        136,
+        86
+      ],
+      "sha256": "0e5ef0227140570965628c50beba5b70967e78138596fc6619e2ee52f21f0474"
+    },
+    {
+      "category": "جغرافيا",
+      "approved_tile": 2,
+      "original_index": 2,
+      "crop_px": [
+        140,
+        86
+      ],
+      "sha256": "c73ac0af56b811903cd65b72aa5be3a6cf8ba66de6c33777fd87a2f0feee3150"
+    },
+    {
+      "category": "أسئلة متنوعة",
+      "approved_tile": 3,
+      "original_index": 3,
+      "crop_px": [
+        137,
+        86
+      ],
+      "sha256": "61b5e61ec5636023d0fab88c5fc355f517a9a8c01e3ca3a1af559ec9a6345933"
+    },
+    {
+      "category": "ألغاز",
+      "approved_tile": 4,
+      "original_index": 4,
+      "crop_px": [
+        130,
+        86
+      ],
+      "sha256": "4da1bd97a6124cdbb73be36858eceb8a24a3c6044818331e6a80b6c1bb37455c"
+    },
+    {
+      "category": "أفلام",
+      "approved_tile": 5,
+      "original_index": 5,
+      "crop_px": [
+        131,
+        86
+      ],
+      "sha256": "96cab49a1ad6cf06ce52f13007c3bd6664826128e909bd0418c58a4a542e84c3"
+    },
+    {
+      "category": "مسلسلات عربية",
+      "approved_tile": 6,
+      "original_index": 6,
+      "crop_px": [
+        133,
+        86
+      ],
+      "sha256": "12dc51c27c58f2fa303d0fc5677faf4dbc6b217dc396dc85f3dbcf1c40f6f88f"
+    },
+    {
+      "category": "كرتون",
+      "approved_tile": 7,
+      "original_index": 7,
+      "crop_px": [
+        126,
+        86
+      ],
+      "sha256": "637ad209523d303b35651addd2f8412fc519fae011eac4069dff83c497843235"
+    },
+    {
+      "category": "حضارات قديمة",
+      "approved_tile": 8,
+      "original_index": 36,
+      "crop_px": [
+        130,
+        86
+      ],
+      "sha256": "821c6710fb1543ac25f91f0a2c1aec5dab3b86388e3b0e6d3d7b97eef19243b7"
+    },
+    {
+      "category": "عواصم",
+      "approved_tile": 9,
+      "original_index": 8,
+      "crop_px": [
+        136,
+        77
+      ],
+      "sha256": "b5c3337e5e2472f489c6fa8874cdadad9e4706a3178770ed378d711600121f5b"
+    },
+    {
+      "category": "الإمارات",
+      "approved_tile": 10,
+      "original_index": 9,
+      "crop_px": [
+        140,
+        77
+      ],
+      "sha256": "2104aa77c7241ee47a3bf9854d3c518d57ab890f67607430c792108fc9062dd1"
+    },
+    {
+      "category": "كرة القدم",
+      "approved_tile": 11,
+      "original_index": 15,
+      "crop_px": [
+        137,
+        77
+      ],
+      "sha256": "2a408107e6f9cc8648c487805945b71ce6988ec40b77519fb2ff2d281b874680"
+    },
+    {
+      "category": "ملاكمة وUFC",
+      "approved_tile": 12,
+      "original_index": 16,
+      "crop_px": [
+        130,
+        77
+      ],
+      "sha256": "c013568bc7650c6b49458372be2519992fd99cc2167d45e4be7bc619a184232a"
+    },
+    {
+      "category": "ملاعب العالم",
+      "approved_tile": 13,
+      "original_index": 20,
+      "crop_px": [
+        131,
+        77
+      ],
+      "sha256": "8d95fb98ec2841ed75bc1802fc81604da372912b77352b13b2e514b29a20e009"
+    },
+    {
+      "category": "من اللاعب",
+      "approved_tile": 14,
+      "original_index": 21,
+      "crop_px": [
+        133,
+        77
+      ],
+      "sha256": "3f27c7438fe4059ebdf0fa51c76fb67c77ef95e8711b549ff2b13ddb3a15e054"
+    },
+    {
+      "category": "بلايستيشن كلاسيك",
+      "approved_tile": 15,
+      "original_index": 22,
+      "crop_px": [
+        126,
+        77
+      ],
+      "sha256": "12e764fe12e59acedc65402cc01677fa7b630b8fac8a62492bc98a4d545b594f"
+    },
+    {
+      "category": "شخصيات الألعاب",
+      "approved_tile": 16,
+      "original_index": 23,
+      "crop_px": [
+        130,
+        77
+      ],
+      "sha256": "abdcbb0989038d6b800f5e75639d9c01cb90081855910adde430a3c68fe3c22f"
+    },
+    {
+      "category": "ديزني وبيكسار",
+      "approved_tile": 17,
+      "original_index": 24,
+      "crop_px": [
+        136,
+        82
+      ],
+      "sha256": "86a9ce7e4fcd2e41c368490053b7785f06d2accf03dd30647cf92a25edfda03e"
+    },
+    {
+      "category": "مارفل وDC",
+      "approved_tile": 18,
+      "original_index": 25,
+      "crop_px": [
+        140,
+        82
+      ],
+      "sha256": "93ec52b46d860d0738fa3e0da337f51aaf7113782751fc9e14f37bff7534e664"
+    },
+    {
+      "category": "اللهجات العربية",
+      "approved_tile": 19,
+      "original_index": 26,
+      "crop_px": [
+        137,
+        82
+      ],
+      "sha256": "11cf0605f9e2f42b5a3f526d4307e233984485874aaa1fd75bf2da7a09071cfa"
+    },
+    {
+      "category": "أكمل المثل",
+      "approved_tile": 20,
+      "original_index": 27,
+      "crop_px": [
+        130,
+        82
+      ],
+      "sha256": "b3bcd462da255b15ad1f2ebad20ad8da41e210f9f45049902797551fb525fd4f"
+    },
+    {
+      "category": "اللغة العربية",
+      "approved_tile": 21,
+      "original_index": 28,
+      "crop_px": [
+        131,
+        82
+      ],
+      "sha256": "20c692a83728e81fed3fc470d19bb8292cf62fbaca7bd3c3792174591755bd3b"
+    },
+    {
+      "category": "معلومات إسلامية",
+      "approved_tile": 22,
+      "original_index": 29,
+      "crop_px": [
+        133,
+        82
+      ],
+      "sha256": "367ecd1d22b245a77173ecb6f18f42ecaff2bb394f0c2f4ac6d17e51b1c077a6"
+    },
+    {
+      "category": "عالم الحيوانات",
+      "approved_tile": 23,
+      "original_index": 30,
+      "crop_px": [
+        126,
+        82
+      ],
+      "sha256": "97950d64acc2cc8f19876d57e335735233b732a9775673d15c13eea360f7fdd1"
+    },
+    {
+      "category": "النباتات",
+      "approved_tile": 24,
+      "original_index": 37,
+      "crop_px": [
+        130,
+        82
+      ],
+      "sha256": "26bc6736fecde44cabd744e7b26a2676fee1aec2ebe90d3bbbe10907d364ab33"
+    },
+    {
+      "category": "أكلات العرب",
+      "approved_tile": 25,
+      "original_index": 31,
+      "crop_px": [
+        136,
+        83
+      ],
+      "sha256": "573698d411309dcef6eec8049f4017a70819bcbf14f505911a1a88698adf0744"
+    },
+    {
+      "category": "معالم مشهورة",
+      "approved_tile": 26,
+      "original_index": 32,
+      "crop_px": [
+        140,
+        83
+      ],
+      "sha256": "e311e2c42be70e370a0619f74ec4d014ce8ba81cac0ab6f7f50b418c65314ed7"
+    },
+    {
+      "category": "عملات العالم",
+      "approved_tile": 27,
+      "original_index": 33,
+      "crop_px": [
+        137,
+        83
+      ],
+      "sha256": "9dab2ab9bbebb7fb5145e7b0f8f17c8225e9a1b5b29333a6f99ac4b6958edd58"
+    },
+    {
+      "category": "هجوم العمالقة AOT",
+      "approved_tile": 28,
+      "original_index": 34,
+      "crop_px": [
+        130,
+        83
+      ],
+      "sha256": "e93cdfab3852fc2b025599e7f69b4734aeed9eb1f42704ae4b60b630eb87c831"
+    },
+    {
+      "category": "بلاك كلوفر Black Clover",
+      "approved_tile": 29,
+      "original_index": 35,
+      "crop_px": [
+        131,
+        83
+      ],
+      "sha256": "2cd59cfffa5291d5794ebe6d046611107d554bb3eee6086d5eea42b1ab3d746c"
+    },
+    {
+      "category": "كلمات ومعاني",
+      "approved_tile": 30,
+      "original_index": 41,
+      "crop_px": [
+        133,
+        83
+      ],
+      "sha256": "f571c72c310aee7f1f6c743f96e7e05d7d1a7615a36a1faf83b26918be41ef49"
+    },
+    {
+      "category": "عادات وتقاليد عربية",
+      "approved_tile": 31,
+      "original_index": 42,
+      "crop_px": [
+        126,
+        83
+      ],
+      "sha256": "61628c1f79341c34a8f009212707f4b6040a3d56a465a11087e1a8646e96cdab"
+    },
+    {
+      "category": "تحدي الحروف",
+      "approved_tile": 32,
+      "original_index": 44,
+      "crop_px": [
+        130,
+        83
+      ],
+      "sha256": "cd57ea4831039801dd3bff29e6890b0421dfff49c89a9ec050af5e456f881b92"
+    },
+    {
+      "category": "قصص الأنبياء",
+      "approved_tile": 33,
+      "original_index": 46,
+      "crop_px": [
+        136,
+        78
+      ],
+      "sha256": "2bf9edaee9e148686ef24d0b9fab3fdf45e952116cfed752c8c736c5be979316"
+    },
+    {
+      "category": "شعارات الشركات",
+      "approved_tile": 34,
+      "original_index": 48,
+      "crop_px": [
+        140,
+        78
+      ],
+      "sha256": "57a0d8bade5a5ac53caf9f0fc9db7aedd73b0eb40420dbd60c8b1c37906e3089"
+    },
+    {
+      "category": "ذكريات الطفولة",
+      "approved_tile": 35,
+      "original_index": 49,
+      "crop_px": [
+        137,
+        78
+      ],
+      "sha256": "916ce5ec8dcd85b4dd4b7ff342aed6adef631caaa7e5d1f83cbe01191d8a3aa0"
+    },
+    {
+      "category": "خمن من الإيموجي",
+      "approved_tile": 36,
+      "original_index": 50,
+      "crop_px": [
+        130,
+        78
+      ],
+      "sha256": "3481e04deb29e494624703da038430ec3849ae4b465c25b1c95d6e8248675f61"
+    },
+    {
+      "category": "الدوري الإماراتي",
+      "approved_tile": 37,
+      "original_index": 11,
+      "crop_px": [
+        131,
+        78
+      ],
+      "sha256": "15e0abbe4b0301b14ddfe8e7184e67e14cd4e4a5c89877e84494455f6a1458dc"
+    },
+    {
+      "category": "شباب الأهلي",
+      "approved_tile": 38,
+      "original_index": 12,
+      "crop_px": [
+        133,
+        78
+      ],
+      "sha256": "b91e5822129562fa1af8b0a4be175429b6db7feacfeeb5d4d1727ddf98e02402"
+    },
+    {
+      "category": "نادي العين",
+      "approved_tile": 39,
+      "original_index": 13,
+      "crop_px": [
+        126,
+        78
+      ],
+      "sha256": "5d812f1357c4d20d9640cd36acaaf27282a4b63a7822ecbc47b3eee28546be67"
+    },
+    {
+      "category": "الوصل",
+      "approved_tile": 40,
+      "original_index": 14,
+      "crop_px": [
+        130,
+        78
+      ],
+      "sha256": "9397ce3984727c6fab6ce38b6232d79f69a7fd802b76ff9093483e9ff560c79f"
+    },
+    {
+      "category": "الدوري الإسباني",
+      "approved_tile": 41,
+      "original_index": 18,
+      "crop_px": [
+        136,
+        70
+      ],
+      "sha256": "b0649fe56b66e63eb4f09f0c4b1c8af160909d8e00851507f17282a7acaa4bad"
+    },
+    {
+      "category": "الدوري الإنجليزي",
+      "approved_tile": 42,
+      "original_index": 19,
+      "crop_px": [
+        140,
+        70
+      ],
+      "sha256": "56b4b1c2f0535913ac096309121e879cadbab9d0fa3d25dee3bb40c37bc1417b"
+    },
+    {
+      "category": "دوري أبطال أوروبا",
+      "approved_tile": 43,
+      "original_index": 17,
+      "crop_px": [
+        137,
+        70
+      ],
+      "sha256": "c4813f551963458b1860d7e3f665ed82295b900d762e7ef2e8b0fa7ec4a97600"
+    },
+    {
+      "category": "الخليج",
+      "approved_tile": 44,
+      "original_index": 10,
+      "crop_px": [
+        130,
+        70
+      ],
+      "sha256": "1a694a19fcc3abf28f4630ca419fd89fc28c9e6565305b2294c522f27917dd4a"
+    },
+    {
+      "category": "أعلام الدول",
+      "approved_tile": 45,
+      "original_index": 43,
+      "crop_px": [
+        131,
+        70
+      ],
+      "sha256": "7b26f1c0c15d019411ac8d348539a10c09192375a8ec96673e831317aacf0c1a"
+    },
+    {
+      "category": "صحابة رسول الله صلى الله عليه وسلم",
+      "approved_tile": 46,
+      "original_index": 45,
+      "crop_px": [
+        133,
+        70
+      ],
+      "sha256": "08ef4133799ccc740e4620fad7664d8ce9404de1b4e628efbb59c6c3e0767c7f"
+    },
+    {
+      "category": "السيرة النبوية",
+      "approved_tile": 47,
+      "original_index": 63,
+      "crop_px": [
+        126,
+        70
+      ],
+      "sha256": "bfb0d57ec0367207608bb6a862297a498e554192dbd32d27ebb1eadd06a26a6b"
+    },
+    {
+      "category": "علوم القرآن",
+      "approved_tile": 48,
+      "original_index": 64,
+      "crop_px": [
+        130,
+        70
+      ],
+      "sha256": "9eb7f086e23d1cfe3b09182884d6bd3fc88b997d321e1cc116583fec57a74799"
+    },
+    {
+      "category": "الكرة الذهبية",
+      "approved_tile": 49,
+      "original_index": 51,
+      "crop_px": [
+        136,
+        74
+      ],
+      "sha256": "b142078f307d518bd9541c1942989b772838a75516e860a6ad293e48710a192e"
+    },
+    {
+      "category": "خمن اللاعب من مسيرته",
+      "approved_tile": 50,
+      "original_index": 52,
+      "crop_px": [
+        140,
+        74
+      ],
+      "sha256": "43b4796650d553d171175d811f3b0c31a4f99c847bf01403e7fa2959cb69fcf8"
+    },
+    {
+      "category": "شعارات الأندية",
+      "approved_tile": 51,
+      "original_index": 53,
+      "crop_px": [
+        137,
+        74
+      ],
+      "sha256": "ab09971c40ffcc045e18b11e608101a5c306292cdd86551638b002bb03c1f6a8"
+    },
+    {
+      "category": "مدن الخليج",
+      "approved_tile": 52,
+      "original_index": 54,
+      "crop_px": [
+        130,
+        74
+      ],
+      "sha256": "d2f5ed7de1df3ba5101df6baa6b134d055d2f2a8d756ea9bc450e9824fc5fe0e"
+    },
+    {
+      "category": "خمن الشخصية الكرتونية",
+      "approved_tile": 53,
+      "original_index": 55,
+      "crop_px": [
+        131,
+        74
+      ],
+      "sha256": "7d7ab1f57ff4323297f6da5b9a9512ea5099116d0037355dde07baa786a7b86b"
+    },
+    {
+      "category": "سبيستون",
+      "approved_tile": 54,
+      "original_index": 56,
+      "crop_px": [
+        133,
+        74
+      ],
+      "sha256": "1351b9a1bb3f0711863b1f2a60925af88b465c627e394c7f605691a1fdad8369"
+    },
+    {
+      "category": "عالم ألعاب الفيديو",
+      "approved_tile": 55,
+      "original_index": 57,
+      "crop_px": [
+        126,
+        74
+      ],
+      "sha256": "f50b29fe8fe6d83b245c35744c578f5523f4ef9517696e2c2682b9845f1701d2"
+    },
+    {
+      "category": "العطور المشهورة",
+      "approved_tile": 56,
+      "original_index": 58,
+      "crop_px": [
+        130,
+        74
+      ],
+      "sha256": "b8c7a69b8accaabeafde5703b02395dc78c802abdd42c7f97578cc50aac099b7"
+    },
+    {
+      "category": "السيارات وشركاتها",
+      "approved_tile": 57,
+      "original_index": 59,
+      "crop_px": [
+        136,
+        79
+      ],
+      "sha256": "e080b3d8f27b18bc131caea039004bffa6c9e8be11ac8c28498f04d354fd6b27"
+    },
+    {
+      "category": "الفضاء والمجموعة الشمسية",
+      "approved_tile": 58,
+      "original_index": 60,
+      "crop_px": [
+        140,
+        79
+      ],
+      "sha256": "b7154123a6758a8e5500c6c18ba0579962fc6f81bc92353c3bf2f0cb62fb8bf0"
+    },
+    {
+      "category": "الاختراعات والمخترعون",
+      "approved_tile": 59,
+      "original_index": 61,
+      "crop_px": [
+        137,
+        79
+      ],
+      "sha256": "0a1068579951773f93a93ec7e8eefe0dfab4787c5fb1d4c3e5b4c8f93e17488b"
+    },
+    {
+      "category": "عالم الطيران",
+      "approved_tile": 60,
+      "original_index": 62,
+      "crop_px": [
+        130,
+        79
+      ],
+      "sha256": "534f62080848bda3c52f156d15eb99b82e8e082c362a0a76836db7368b47b7a0"
+    },
+    {
+      "category": "اكتشف الدولة",
+      "approved_tile": 61,
+      "original_index": 38,
+      "crop_px": [
+        131,
+        79
+      ],
+      "sha256": "a6aff018fb25b00b296517a29356e660e0a1ac27bb6832fa3dc9c7035d3d9a32"
+    },
+    {
+      "category": "من أنا",
+      "approved_tile": 62,
+      "original_index": 40,
+      "crop_px": [
+        133,
+        79
+      ],
+      "sha256": "4f495b66246aa852c4731b46343f4b5273f533c49bff58b4412bfb23bd54f54d"
+    },
+    {
+      "category": "ما الرابط",
+      "approved_tile": 63,
+      "original_index": 47,
+      "crop_px": [
+        126,
+        79
+      ],
+      "sha256": "46612ef7ea5751943314251f84f04971545734bd7016c8864b46bc76702775b8"
+    },
+    {
+      "category": "تقنية وإنترنت",
+      "approved_tile": 64,
+      "original_index": 39,
+      "crop_px": [
+        130,
+        79
+      ],
+      "sha256": "0c8d6e8a053419ae0d7bfa9c586afe5b11fefb16ef24a5fce0680f46dae8a734"
+    },
+    {
+      "category": "أكلات رمضان",
+      "approved_tile": 65,
+      "original_index": 65,
+      "crop_px": [
+        136,
+        86
+      ],
+      "sha256": "2741333334785366226e38b3a5185e34b6f5cebe6c0c51ab95d5a777e5c2b638"
+    },
+    {
+      "category": "أكمل الحروف الناقصة",
+      "approved_tile": 66,
+      "original_index": 66,
+      "crop_px": [
+        140,
+        86
+      ],
+      "sha256": "58496af3ce831b745aef40ae36a1f6d61046975dfac3f29f8602d349957c9258"
+    },
+    {
+      "category": "خمن الشيء من جزء من الصورة",
+      "approved_tile": 67,
+      "original_index": 67,
+      "crop_px": [
+        137,
+        86
+      ],
+      "sha256": "0b15cd65f03f7ed0679719399a94d9dc82e53698a15dae4068f809dc1959d4ae"
+    }
+  ],
+  "note": "Approved composite used; low native resolution, not separate HD source images. Game text and gameplay retained. Three image-question categories remain locked."
+}

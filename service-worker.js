@@ -1,8 +1,8 @@
 /* Jaras Neon Stage 07B: embedded artwork. Asset cache only: never touches localStorage,
  * IndexedDB, Firebase, scores, questions, preferences or saved matches. */
 'use strict';
-const CACHE = 'jaras-2428-categories50-v4';
-const ASSETS = ["index.html","trivia.html","feud.html","vault.html","mystery.html","jaras-category-art.js","jaras-category-art.css","jaras-motion.js","jaras-motion.css","jaras-announcer.js","jaras-audio.js","jaras-v53.js","neon-stage.css","neon-view.js","chest-bronze.svg","chest-gold.svg","chest-silver.svg","vault-door.svg","icon-180.png","icon-192.png","icon-512.png","manifest.webmanifest","version.json"];
+const CACHE = 'jaras-v162-text-83-r1';
+const ASSETS = ["index.html", "trivia.html", "feud.html", "vault.html", "mystery.html", "jaras-category-art.js", "jaras-category-art.css", "jaras-motion.js", "jaras-motion.css", "jaras-announcer.js", "jaras-audio.js", "jaras-v53.js", "neon-stage.css", "neon-view.js", "chest-bronze.svg", "chest-gold.svg", "chest-silver.svg", "vault-door.svg", "icon-180.png", "icon-192.png", "icon-512.png", "manifest.webmanifest", "version.json"];
 const scoped = name => new URL(name, self.registration.scope).href;
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
